@@ -82,7 +82,7 @@ It is similar to a combo with 2 distinct differences:
 2. It works for every key by default rather than having to define them each manually.
 
 **How do I type a repeat of the activator key?**  
-By default both leader keys act as leaders for each other.
+By default both activator keys act as activators for each other.
 
 **How do I define more activator keys?**  
 Only 2 activator keys are supported.
