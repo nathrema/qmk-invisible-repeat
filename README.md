@@ -74,7 +74,7 @@ For example: `qmk_firmware/keyboards/<keyboard brand>/<keyboard name>/<keyboard 
 
 ## FAQ
 
-**Isn't this just combos?**  
+**Isn't this just a combo?**  
 It is similar to a combo with 2 distinct differences:  
 1. The pressed keys still output their characters.
 2. Every key triggers the combo (rather than having to define each manually).
