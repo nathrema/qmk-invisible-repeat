@@ -5,7 +5,7 @@ Repeat key functionality without the key.
 
 A repeat key, although useful, takes up space on the keyboard. In the [Alternate Keyboard Layouts](https://discord.gg/pjhz8QtjE2) community we'd rather have that space for other keys.
 
-### Invisible Repeat
+#### Invisible Repeat
 Invisible repeat is simply a leader key and an activator key. Pressing the leader key outputs it's default character. Pressing an activator key while the leader key is down outputs the leader key's character again. That's it!
 
 Imagine we set our leader key to `<space>` and want to type the word `fee`.  
@@ -44,14 +44,14 @@ Flash!
 ## Options
 These are put into your `config.h` and change how invisible repeat functions.
 
-### INVISIBLE_REPEAT_TERM
-`#define INVISIBLE_REPEAT_TERM 40`
-The window in which pressing an activator key outputs a leader key.
+#### INVISIBLE_REPEAT_TERM
+`#define INVISIBLE_REPEAT_TERM 40`  
+The window in which pressing an activator key outputs a leader key.  
 Defaults to `40`.
 
-### INVISIBLE_REPEAT_NO_TIMER
-`#define INVISIBLE_REPEAT_NO_TIMER`
-Disables the timer entirely.
+#### INVISIBLE_REPEAT_NO_TIMER
+`#define INVISIBLE_REPEAT_NO_TIMER`  
+Disables the timer entirely.  
 Defaults to `false`.
 
 
