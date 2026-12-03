@@ -25,8 +25,6 @@ With invisible repeat, it looks like this:
 `<space> keyup`
 `e keyup`
 
-Only the first character in a chord sequence triggers a repeat.
-
 ## Usage
 
 To start, import `invisible_repeat.h`
