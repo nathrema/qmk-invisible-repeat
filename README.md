@@ -32,7 +32,7 @@ To start, import `invisible_repeat.h`
 import "../invisible-repeat.h"
 ```
 
-Next, define your leader keys.
+Next, define your activator keys.
 ```
 void keyboard_post_init_user(void) {
     set_invisible_repeat_activator(KC_E, KC_SPC);
