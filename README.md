@@ -77,7 +77,7 @@ For example: `qmk_firmware/keyboards/<keyboard brand>/<keyboard name>/<keyboard 
 **Isn't this just a combo?**  
 It is similar to a combo with 2 distinct differences:  
 1. The pressed keys still output their characters.
-2. Every key triggers the combo (rather than having to define each manually).
+2. Every key starts the combo (rather than having to define each manually).
 
 **How do I type a repeat of the activator key?**  
 By default both activator keys act as activators for each other.
