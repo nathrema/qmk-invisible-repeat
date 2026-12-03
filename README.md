@@ -57,7 +57,7 @@ Defaults to `false`.
 
 ## Install
 
-1. Copy `invisible_repeat.h` to your keyboard's keymap directory.
+1. Copy `invisible_repeat.h` to your keyboard's keymap directory.  
 For example: `qmk_firmware/keyboards/<keyboard brand>/<keyboard name>/<keyboard version>/keymaps`
 
 2. Create a keymap using QMK's [Configurator](https://config.qmk.fm).
