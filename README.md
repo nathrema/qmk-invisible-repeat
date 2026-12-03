@@ -79,7 +79,7 @@ It is similar to a combo with 2 distinct differences:
 1. The pressed keys still output their characters.
 2. It works for every key by default rather than having to define them each manually.
 
-**How do I type a repeat of the leader key?**
+**How do I type a repeat of the leader key?**  
 By default both leader keys act as leaders for each other.
 
 **Which layout should I learn?**  
