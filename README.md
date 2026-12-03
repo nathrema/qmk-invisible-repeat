@@ -8,8 +8,8 @@ A repeat key, although useful, takes up space on the keyboard. In the [Alternate
 ### Invisible Repeat
 Invisible repeat is simply a leader key and an activator key. Pressing the leader key outputs it's default character. Pressing an activator key while the leader key is down outputs the leader key's character again. That's it!
 
-Imagine we set our leader key to `<space>` and want to type the word `fee`.
-Normally that would look like this:
+Imagine we set our leader key to `<space>` and want to type the word `fee`.  
+Normally that would look like this:  
 `f keydown`
 `f keyup`
 `e keydown`
@@ -17,7 +17,7 @@ Normally that would look like this:
 `e keydown`
 `e keyup`
 
-With invisible repeat, it looks like this:
+With invisible repeat, it looks like this:  
 `f keydown`
 `f keyup`
 `e keydown`
