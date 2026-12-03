@@ -6,7 +6,7 @@ Repeat key functionality without the key.
 A repeat key, although useful, takes up space on the keyboard. In the [Alternate Keyboard Layouts](https://discord.gg/pjhz8QtjE2) community we'd rather have that space for other keys.
 
 #### Invisible Repeat
-Invisible repeat is simply a leader key and an activator key. Pressing the leader key outputs it's default character. Pressing an activator key while the leader key is down outputs the leader key's character again. That's it!
+Invisible repeat is simply a leader key and an activator key. Pressing a leader key outputs it's character as normal. Pressing an activator key while the leader key is down outputs the leader key's character again. That's it!
 
 Imagine we set our leader key to `<space>` and want to type the word `fee`.  
 Normally that would look like this:  
