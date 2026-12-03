@@ -82,5 +82,8 @@ It is similar to a combo with 2 distinct differences:
 **How do I type a repeat of the leader key?**  
 By default both leader keys act as leaders for each other.
 
+**How do I define more leader keys?**  
+Only 2 leader keys are supported.
+
 **Which layout should I learn?**  
 If you'd like to learn more about Alternate Keyboard Layouts, join us in our [discord](https://discord.gg/pjhz8QtjE2). We are always happy to help.
