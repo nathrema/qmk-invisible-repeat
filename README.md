@@ -25,6 +25,8 @@ With invisible repeat, it looks like this:
 `<space> keyup`
 `e keyup`
 
+Only the first character in a chord sequence triggers a repeat.
+
 ## Usage
 
 To start, import `invisible_repeat.h`
@@ -46,7 +48,7 @@ These are put into your `config.h` and change how invisible repeat functions.
 
 #### INVISIBLE_REPEAT_TERM
 `#define INVISIBLE_REPEAT_TERM 40`  
-The window in which pressing an activator key outputs a leader key.  
+The window in which pressing an activator key outputs the leader key.  
 Defaults to `40`.
 
 #### INVISIBLE_REPEAT_NO_TIMER
