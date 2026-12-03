@@ -6,9 +6,9 @@ Repeat key functionality without the key.
 A repeat key, although useful, takes up space on the keyboard. In the [Alternate Keyboard Layouts](https://discord.gg/pjhz8QtjE2) community we'd rather have that space for other keys.
 
 #### Invisible Repeat
-Invisible repeat turns every key into a leader key, while you define the activator key. Pressing a leader key outputs it's character as normal. Pressing an activator key while the leader key is down outputs the leader key's character again. That's it!
+Invisible repeat turns every key into a leader key, while you define the activator keys. Pressing a leader key outputs it's character as normal. Pressing an activator key while the leader key is held down outputs the leader key's character again. That's it!
 
-Imagine we set our leader key to `<space>` and want to type the word `fee`.  
+Imagine we set our activator key to `<space>` and want to type the word `fee`.  
 Normally that would look like this:  
 `f keydown`
 `f keyup`
@@ -79,7 +79,7 @@ For example: `qmk_firmware/keyboards/<keyboard brand>/<keyboard name>/<keyboard 
 **Isn't this just combos?**  
 It is similar to a combo with 2 distinct differences:  
 1. The pressed keys still output their characters.
-2. It works for every key by default rather than having to define them each manually.
+2. Every key triggers the combo (rather than having to define each manually).
 
 **How do I type a repeat of the activator key?**  
 By default both activator keys act as activators for each other.
